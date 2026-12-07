@@ -1,4 +1,4 @@
-# RYZONE
+# RIYZONE
 
 AI Cartoon Movie Maker
 
