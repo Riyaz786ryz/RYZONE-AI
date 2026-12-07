@@ -84,7 +84,7 @@ class _CreateCartoonVideoScreenState extends State<CreateCartoonVideoScreen> {
                   ),
                   SizedBox(height: 7),
                   Text(
-                    'Just tell RYZONE your story. The AI movie workflow will prepare characters, scenes, dialogue, camera directions, voices and music for you.',
+                    'Just tell RIYZONE your story. The AI movie workflow will prepare characters, scenes, dialogue, camera directions, voices and music for you.',
                     style: TextStyle(color: Colors.white70, height: 1.4),
                   ),
                 ],
@@ -195,7 +195,7 @@ class _CreateCartoonVideoScreenState extends State<CreateCartoonVideoScreen> {
                               padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 7),
                               color: Colors.black.withValues(alpha: 0.72),
                               child: const Text(
-                                'RYZONE DEMO',
+                                'RIYZONE DEMO',
                                 style: TextStyle(
                                   color: Colors.white,
                                   fontWeight: FontWeight.w900,

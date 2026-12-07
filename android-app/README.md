@@ -1,6 +1,6 @@
-# RYZONE — Android App
+# RIYZONE — Android App
 
-Flutter starter for the RYZONE cartoon movie studio.
+Flutter starter for the RIYZONE cartoon movie studio.
 
 ## Current working module
 
