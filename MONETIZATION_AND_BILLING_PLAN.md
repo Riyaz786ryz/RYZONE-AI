@@ -1,10 +1,10 @@
-# RYZONE — Monetization and Billing Plan
+# RIYZONE — Monetization and Billing Plan
 
 Status: product direction approved; prices are provisional; no purchases or paid entitlements are active yet.
 
 ## Product model
 
-RYZONE will launch with three access paths:
+RIYZONE will launch with three access paths:
 
 1. **Free plan** — lets new users try the product with strict daily limits.
 2. **Premium monthly subscription** — unlocks a larger monthly generation allowance and premium tools.
@@ -24,7 +24,7 @@ These are discussion prices only. Do not publish them, create Play products, or 
 
 ## Purchase and entitlement architecture
 
-- Android app uses Google Play Billing for digital features and services when distributed through Google Play, unless RYZONE separately enrolls in and satisfies an eligible alternative-billing programme.
+- Android app uses Google Play Billing for digital features and services when distributed through Google Play, unless RIYZONE separately enrolls in and satisfies an eligible alternative-billing programme.
 - Keep product IDs stable, for example `ryzone_premium_monthly` and `ryzone_video_credit_1`; create them in Play Console only when the developer account and product details are ready.
 - The app starts a purchase and sends the purchase token to the authenticated backend.
 - The backend verifies purchase tokens with Google Play Developer APIs, checks package name, product ID, purchase state, acknowledgement/consumption state, expiry and cancellation, then writes the entitlement to the user's Firebase UID.
@@ -33,7 +33,7 @@ These are discussion prices only. Do not publish them, create Play products, or 
 - For one-time video credits, grant credits only after verified purchase. Reserve credits before paid generation; consume only on successful completion under a documented retry/refund policy.
 - For subscriptions, store entitlement status and expiry on the server. Check entitlement on every paid generation request.
 - Keep an auditable ledger of purchase events, credit grants, reservations, successful charges, refunds and reversals.
-- Never store card details or payment credentials in RYZONE.
+- Never store card details or payment credentials in RIYZONE.
 
 ## Backend data model (planned)
 
