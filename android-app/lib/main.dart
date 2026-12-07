@@ -36,7 +36,7 @@ class RyzonAiApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => MaterialApp(
-        title: 'RYZONE',
+        title: 'RIYZONE',
         debugShowCheckedModeBanner: false,
         theme: ThemeData(
           useMaterial3: true,
@@ -132,7 +132,7 @@ class _GoogleSignInScreenState extends State<GoogleSignInScreen> {
                 children: [
                   const Icon(Icons.auto_awesome, size: 72, color: Color(0xFFC8B6FF)),
                   const SizedBox(height: 18),
-                  const Text('RYZONE', style: TextStyle(fontSize: 30, fontWeight: FontWeight.w800)),
+                  const Text('RIYZONE', style: TextStyle(fontSize: 30, fontWeight: FontWeight.w800)),
                   const SizedBox(height: 10),
                   const Text(
                     'Sign in with Google to enter your AI cartoon studio.',
@@ -194,7 +194,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
       body: Center(child: SingleChildScrollView(padding: const EdgeInsets.all(24), child: Column(mainAxisSize: MainAxisSize.min, children: [
         CircleAvatar(radius: 48, backgroundImage: user?.photoURL != null ? NetworkImage(user!.photoURL!) : null, child: user?.photoURL == null ? const Icon(Icons.person, size: 48) : null),
         const SizedBox(height: 18),
-        Text((user?.displayName?.trim().isNotEmpty ?? false) ? user!.displayName! : 'RYZONE User', style: const TextStyle(fontSize: 22, fontWeight: FontWeight.bold), textAlign: TextAlign.center),
+        Text((user?.displayName?.trim().isNotEmpty ?? false) ? user!.displayName! : 'RIYZONE User', style: const TextStyle(fontSize: 22, fontWeight: FontWeight.bold), textAlign: TextAlign.center),
         const SizedBox(height: 8),
         Text(user?.email ?? 'Google account email unavailable', style: const TextStyle(color: Colors.white70), textAlign: TextAlign.center),
         const SizedBox(height: 18),
@@ -206,7 +206,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
           if (snapshot.hasError) return Column(children: [Text('Wallet sync is not available yet: ${snapshot.error}', textAlign: TextAlign.center, style: const TextStyle(color: Colors.orangeAccent)), TextButton(onPressed: () => setState(() => _accountFuture = _loadAccount()), child: const Text('Retry'))]);
           final wallet = snapshot.data?['wallet'] as Map<String, dynamic>?;
           final credits = (wallet?['credits'] as num?)?.toInt() ?? 0;
-          return Card(child: Padding(padding: const EdgeInsets.all(18), child: Column(children: [const Text('RYZONE Credits', style: TextStyle(color: Colors.white70)), const SizedBox(height: 6), Text(credits.toString(), style: const TextStyle(fontSize: 28, fontWeight: FontWeight.bold)), const SizedBox(height: 4), const Text('Secure wallet balance', style: TextStyle(color: Colors.white54, fontSize: 12))])));
+          return Card(child: Padding(padding: const EdgeInsets.all(18), child: Column(children: [const Text('RIYZONE Credits', style: TextStyle(color: Colors.white70)), const SizedBox(height: 6), Text(credits.toString(), style: const TextStyle(fontSize: 28, fontWeight: FontWeight.bold)), const SizedBox(height: 4), const Text('Secure wallet balance', style: TextStyle(color: Colors.white54, fontSize: 12))])));
         }),
       ]))),
     );
@@ -257,7 +257,7 @@ const features = <StudioFeature>[
   StudioFeature('AI Lighting Studio', 'Control cinematic light and shadows', Icons.light_mode_outlined),
   StudioFeature('Special Effects Studio', 'Plan magic, smoke and visual effects', Icons.bolt_outlined),
   StudioFeature('Global Language Studio', 'Plan dubbing and subtitles', Icons.translate),
-  StudioFeature('RYZONE Movie Theatre', 'Watch and share finished movies', Icons.local_movies_outlined),
+  StudioFeature('RIYZONE Movie Theatre', 'Watch and share finished movies', Icons.local_movies_outlined),
 ];
 
 class HomeScreen extends StatelessWidget {
@@ -288,7 +288,7 @@ class HomeScreen extends StatelessWidget {
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
                         Text(
-                          (displayName?.isNotEmpty ?? false) ? displayName! : 'RYZONE',
+                          (displayName?.isNotEmpty ?? false) ? displayName! : 'RIYZONE',
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
                           style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 15),
@@ -881,7 +881,7 @@ class _PhotoCharacterScreenState extends State<PhotoCharacterScreen> {
       builder: (dialogContext) => AlertDialog(
         title: const Text('Send photo for AI processing?'),
         content: const Text(
-          'To create a cartoon, the selected photo will be uploaded securely to the RYZONE backend and sent to its configured AI image provider. Only continue if you have permission to use everyone shown in this photo.',
+          'To create a cartoon, the selected photo will be uploaded securely to the RIYZONE backend and sent to its configured AI image provider. Only continue if you have permission to use everyone shown in this photo.',
         ),
         actions: [
           TextButton(
@@ -985,7 +985,7 @@ class _PhotoCharacterScreenState extends State<PhotoCharacterScreen> {
                   style: TextStyle(fontSize: 23, fontWeight: FontWeight.bold)),
               const SizedBox(height: 8),
               const Text(
-                'Select separate character photos or one group photo. RYZONE scans every selected image on this device and combines the detected faces into one cast.',
+                'Select separate character photos or one group photo. RIYZONE scans every selected image on this device and combines the detected faces into one cast.',
                 style: TextStyle(color: Colors.white70, height: 1.45),
               ),
               const SizedBox(height: 18),
@@ -1144,7 +1144,7 @@ class _PhotoCharacterScreenState extends State<PhotoCharacterScreen> {
               ],
               const SizedBox(height: 18),
               const Text(
-                'Privacy: face detection runs on this device. A photo is uploaded to the RYZONE backend and configured AI provider only after you tap Generate and confirm.',
+                'Privacy: face detection runs on this device. A photo is uploaded to the RIYZONE backend and configured AI provider only after you tap Generate and confirm.',
                 style: TextStyle(color: Colors.white54, fontSize: 12, height: 1.4),
               ),
             ],
@@ -1543,7 +1543,7 @@ class _CartoonReelsScreenState extends State<CartoonReelsScreen> {
     final path = _generatedVideoPath;
     if (path == null) return;
     await SharePlus.instance.share(
-      ShareParams(files: [XFile(path)], text: 'Created with RYZONE'),
+      ShareParams(files: [XFile(path)], text: 'Created with RIYZONE'),
     );
   }
 
@@ -2629,7 +2629,7 @@ class _AiMovieStudioScreenState extends State<AiMovieStudioScreen> {
 
   @override
   Widget build(BuildContext context) => Scaffold(
-    appBar: AppBar(title: const Text('RYZONE Movie Studio')),
+    appBar: AppBar(title: const Text('RIYZONE Movie Studio')),
     body: ListView(
       padding: const EdgeInsets.all(18),
       children: [
@@ -2726,7 +2726,7 @@ class FeatureScreen extends StatelessWidget {
                 Text(feature.title, style: Theme.of(context).textTheme.headlineSmall),
                 const SizedBox(height: 10),
                 Text(
-                  'This studio module is part of the RYZONE roadmap. Its working AI features and service connections will be built in the next development steps.',
+                  'This studio module is part of the RIYZONE roadmap. Its working AI features and service connections will be built in the next development steps.',
                   textAlign: TextAlign.center,
                   style: Theme.of(context).textTheme.bodyMedium?.copyWith(color: Colors.white70),
                 ),
